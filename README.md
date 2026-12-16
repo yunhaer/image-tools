@@ -1,6 +1,6 @@
 # 🖼 이미지 용량 압축 · 리사이즈 · 포맷 변환기 (웹도구 3호)
 
-**배포 예정 주소: <https://yunhaer.github.io/image-tools/>** (GitHub Pages, `main` 브랜치 루트 · 저장소 이름 `image-tools`)
+**배포 주소: <https://yunhaer.github.io/image-tools/>** (GitHub Pages, `main` 브랜치 루트 · 2026-12-16 배포 완료)
 `canonical`·`og:url`·`og:image`·`robots.txt`·`sitemap.xml`이 모두 이 주소 기준으로 맞춰져 있습니다.
 
 "JPG 500KB 이하", "가로 800px", "WebP로 변환" 같은 조건을 맞추는 **순수 정적 웹사이트**입니다.
@@ -140,8 +140,7 @@ JPEG/PNG/WebP/GIF 파일**을 씁니다. 해상도 기대값도 PIL이 알려준
 최근 실행 결과: `RUN PASS 224 / FAIL 0` · `ZIP PASS 25 / FAIL 0` · `STATIC PASS 88 / FAIL 0` (합계 337개).
 
 실행 결과는 각 스크립트 마지막 줄(`RUN PASS / FAIL`, `STATIC PASS / FAIL`, `ZIP PASS / FAIL`)로 확인합니다.
-**실제 브라우저(캔버스 인코딩·실제 EXIF 제거) 확인은 이 작업 환경에서 브라우저를 띄울 수 없어 하지 못했습니다.**
-배포 전에 로컬에서 파일을 한 번 열어 사진 1~2장으로 확인하는 것을 권합니다(체크: 변환 결과 용량, 다운로드 파일 열림, ZIP 풀림, 다크모드).
+**2026-12-16 라이브 배포 후 실제 브라우저(Windows Chrome)에서 검증했습니다.** 픽스처 `photo-gps.jpg`(EXIF GPS 포함)를 1200px WebP 82%로 변환해 699KB → 148KB(−79%), 내려받은 파일은 `file` 기준 WebP 1200×900·EXIF 블록 0, ZIP 3장 풀림·CRC 정상, 서류 프리셋(800px·300KB 자동)은 3장 모두 300KB 이하(266/267/51KB)로 확인했습니다. 다만 모바일 폭·다크모드는 CSS 분기만 확인하고 실제 기기 화면에서는 아직 보지 못했습니다.
 
 ## 8. 주의
 

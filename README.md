@@ -140,7 +140,7 @@ JPEG/PNG/WebP/GIF 파일**을 씁니다. 해상도 기대값도 PIL이 알려준
 최근 실행 결과: `RUN PASS 224 / FAIL 0` · `ZIP PASS 25 / FAIL 0` · `STATIC PASS 88 / FAIL 0` (합계 337개).
 
 실행 결과는 각 스크립트 마지막 줄(`RUN PASS / FAIL`, `STATIC PASS / FAIL`, `ZIP PASS / FAIL`)로 확인합니다.
-**2026-12-16 라이브 배포 후 실제 브라우저(Windows Chrome)에서 검증했습니다.** 픽스처 `photo-gps.jpg`(EXIF GPS 포함)를 1200px WebP 82%로 변환해 699KB → 148KB(−79%), 내려받은 파일은 `file` 기준 WebP 1200×900·EXIF 블록 0, ZIP 3장 풀림·CRC 정상, 서류 프리셋(800px·300KB 자동)은 3장 모두 300KB 이하(266/267/51KB)로 확인했습니다. 다만 모바일 폭·다크모드는 CSS 분기만 확인하고 실제 기기 화면에서는 아직 보지 못했습니다.
+**2026-12-16 라이브 배포 후 실제 브라우저(Windows Chrome)에서 검증했습니다.** 픽스처 `photo-gps.jpg`(EXIF GPS 포함)를 1200px WebP 82%로 변환해 699KB → 148KB(−79%), 내려받은 파일을 다시 열어 확인한 결과 WebP 1200×900·EXIF 블록 0, ZIP 3장 풀림·CRC 정상, 서류 프리셋(800px·300KB 자동)은 3장 모두 300KB 이하(266/267/51KB)로 확인했습니다. 다만 모바일 폭·다크모드는 CSS 분기만 확인하고 실제 기기 화면에서는 아직 보지 못했습니다.
 
 ## 8. 주의
 

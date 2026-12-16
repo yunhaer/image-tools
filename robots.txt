@@ -1,0 +1,5 @@
+# 이미지 용량 압축·리사이즈·포맷 변환기
+User-agent: *
+Allow: /
+
+Sitemap: https://yunhaer.github.io/image-tools/sitemap.xml

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 | 이미지 도구</title>
+<meta name="description" content="이미지 용량 압축·리사이즈·포맷 변환기의 개인정보처리방침입니다. 사진은 서버로 전송되지 않고 브라우저 안에서만 처리되며, EXIF 위치·기기 정보는 결과 파일에서 제거됩니다.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yunhaer.github.io/image-tools/privacy.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M14 40l10-11 7 7 5-5 14 14H14z' fill='%23fff'/%3E%3Ccircle cx='22' cy='23' r='5' fill='%23fff' opacity='.85'/%3E%3C/svg%3E">
+<style>
+  :root{ --bg:#f5f7f8; --card:#fff; --text:#0b1517; --soft:#31474a; --muted:#647b7e; --border:#e0e9e8; --primary:#0f766e; --ok-soft:#e7f8f0; --ok:#047857; }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#070d13; --card:#0e161f; --text:#e8f1f1; --soft:#c1d3d4; --muted:#8aa3a6; --border:#1e2f37; --primary:#2dd4bf; --ok-soft:#0d2a22; --ok:#34d399; }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--bg); color:var(--text); line-height:1.75;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 18px 60px; }
+  header{ border-bottom:1px solid var(--border); margin-bottom:26px; }
+  header .wrap{ padding:16px 18px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+  .brand{ font-weight:800; color:var(--text); text-decoration:none; font-size:.95rem; }
+  a{ color:var(--primary); }
+  h1{ font-size:1.5rem; letter-spacing:-.03em; margin:0 0 6px; }
+  .lead{ color:var(--muted); font-size:.88rem; margin:0 0 26px; }
+  h2{ font-size:1.02rem; margin:28px 0 8px; letter-spacing:-.02em; }
+  p, li{ font-size:.9rem; color:var(--soft); }
+  ul{ padding-left:20px; }
+  .box{ background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 18px; }
+  .ok{ background:var(--ok-soft); border:1px solid var(--ok); border-radius:14px; padding:14px 16px; }
+  .ok p{ margin:0; color:var(--ok); font-weight:700; }
+  .ok small{ display:block; color:var(--soft); font-weight:500; margin-top:4px; }
+  table{ width:100%; border-collapse:collapse; font-size:.85rem; margin:10px 0 0; }
+  th,td{ text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); color:var(--soft); vertical-align:top; }
+  th{ font-size:.76rem; color:var(--muted); }
+  footer{ margin-top:34px; border-top:1px solid var(--border); padding-top:16px; font-size:.8rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./index.html">◧ 이미지 도구</a><a href="./index.html">도구로 돌아가기</a></div></header>
+<div class="wrap">
+  <h1>개인정보처리방침</h1>
+  <p class="lead">시행일: 2026년 12월 16일 · 최종 개정일: 2026년 12월 16일</p>
+
+  <div class="ok">
+    <p>사진은 서버로 전송되지 않습니다.</p>
+    <small>이 사이트는 이미지 업로드 기능이 아예 없습니다. 사진은 브라우저의 Canvas API로 기기 안에서만 열리고, 줄이고, 다시 저장됩니다.</small>
+  </div>
+
+  <h2>1. 수집하는 개인정보</h2>
+  <p>본 사이트는 회원가입·로그인·문의 폼을 운영하지 않으며, 이름·전화번호·이메일 등 개인을 식별할 수 있는 정보를 수집하지 않습니다. 변환을 위해 선택한 사진과 설정값은 사용자의 브라우저 메모리에서만 처리되며, 어디에도 업로드·저장·전송되지 않습니다. 페이지를 닫거나 새로고침하면 메모리에서 사라집니다.</p>
+
+  <h2>2. 사진과 메타데이터(EXIF) 처리</h2>
+  <p>사진 파일에는 촬영 위치(GPS), 촬영 기기, 촬영 시각, 때로는 기기 일련번호까지 메타데이터로 들어 있습니다. 본 사이트는 원본 파일을 그대로 전달하지 않고, 캔버스에 다시 그려 새 파일을 만듭니다. 이 과정에서 원본의 EXIF·GPS·XMP 등 메타데이터는 결과 파일에 포함되지 않습니다.</p>
+  <ul>
+    <li>원본에서 발견한 GPS·기기 정보는 화면에 표시만 하며, 외부로 보내지 않습니다.</li>
+    <li>결과 파일은 브라우저가 만든 새 이미지이며, 만들어진 파일을 한 번 더 검사해 메타데이터 잔존 여부를 표시합니다.</li>
+    <li>사용자의 원본 파일은 읽기만 하며 수정·삭제되지 않습니다.</li>
+  </ul>
+
+  <h2>3. 브라우저에 저장되는 것</h2>
+  <p>본 사이트는 변환 설정이나 사진을 서버·쿠키·로컬 스토리지에 저장하지 않습니다. 새로고침하면 설정이 기본값으로 돌아가고 사진 목록도 비워집니다. 이는 사진이 기기에 남지 않도록 하기 위한 의도된 동작입니다.</p>
+
+  <h2>4. 쿠키 및 광고</h2>
+  <p>본 사이트는 Google AdSense 등 제3자 광고를 게재할 수 있습니다. 이 경우 Google 및 광고 파트너는 쿠키를 사용하여 이용자의 이전 방문 기록을 기반으로 광고를 표시할 수 있습니다.</p>
+  <ul>
+    <li>Google이 광고 쿠키를 사용함으로써 이용자는 본 사이트 및 다른 사이트 방문 기록에 기반한 맞춤형 광고를 볼 수 있습니다.</li>
+    <li>맞춤형 광고를 원하지 않는 경우 <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener nofollow">Google 광고 설정</a>에서 해제할 수 있습니다.</li>
+    <li>제3자 광고 사업자의 쿠키 사용에 대한 자세한 내용은 <a href="https://policies.google.com/technologies/ads?hl=ko" target="_blank" rel="noopener nofollow">Google 광고 정책</a>을 참고하세요.</li>
+    <li>광고 스크립트는 사진 처리와 무관하며, 사진이나 변환 결과에 접근하지 않습니다.</li>
+  </ul>
+
+  <h2>5. 내려받기</h2>
+  <p>변환된 사진은 사용자가 저장 버튼을 누를 때만 사용자의 기기로 내려받아집니다. ZIP 일괄 저장도 브라우저 안에서 파일을 묶어 만들며, 서버를 거치지 않습니다. 다운로드 폴더에 저장된 파일의 관리(삭제 포함)는 사용자의 몫입니다.</p>
+
+  <h2>6. 접속 기록</h2>
+  <p>사이트가 호스팅되는 플랫폼(예: GitHub Pages)은 서비스 제공과 보안을 위해 접속 IP, 브라우저 정보, 방문 시각 등 일반적인 서버 로그를 자동으로 기록할 수 있습니다. 이는 통계 및 부정 접속 방지 목적이며, 사진이나 변환 내용과는 무관합니다.</p>
+
+  <h2>7. 제3자 제공</h2>
+  <p>본 사이트는 이용자의 개인정보를 수집하지 않으므로 제3자에게 제공하거나 판매하지 않습니다.</p>
+
+  <h2>8. 이용자의 권리</h2>
+  <p>맞춤형 광고와 쿠키는 브라우저 설정에서 차단하거나 삭제할 수 있습니다. 쿠키를 차단해도 이미지 변환 기능은 정상적으로 동작합니다. 자바스크립트를 끄면 변환이 동작하지 않으므로, 이 경우 브라우저 설정을 확인해 주세요.</p>
+
+  <h2>9. 아동의 개인정보</h2>
+  <p>본 사이트는 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+  <h2>10. 처리 결과에 관한 안내</h2>
+  <p>변환 결과의 용량·해상도·화질은 기기와 브라우저의 이미지 엔진에 따라 조금씩 다를 수 있습니다. 접수처가 정한 용량·형식 조건은 제출 전에 직접 확인해 주세요. 본 도구는 참고용이며, 제출 결과에 대한 책임은 이용자에게 있습니다.</p>
+
+  <h2>11. 방침의 변경</h2>
+  <p>본 방침이 변경되는 경우 이 페이지에 변경 내용과 시행일을 게시합니다. 중요한 변경이 있는 경우 사이트 상단에 안내할 수 있습니다.</p>
+
+  <h2>12. 문의</h2>
+  <p>개인정보 처리와 관련한 문의는 사이트 운영자 이메일(배포 시 기재)로 연락해 주세요.</p>
+
+  <footer>
+    <p>사진은 서버로 전송되지 않고 브라우저 안에서만 처리됩니다. 원본 파일은 수정되지 않습니다.</p>
+    <p><a href="./index.html">← 이미지 도구로 돌아가기</a> · <a href="https://yunhaer.github.io/stock-calc/" rel="noopener">주식 계산기</a> · <a href="https://yunhaer.github.io/dilution-sim/" rel="noopener">희석 시뮬레이터</a></p>
+  </footer>
+</div>
+</body>
+</html>

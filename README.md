@@ -1,6 +1,6 @@
 # 🖼 이미지 용량 압축 · 리사이즈 · 포맷 변환기 (웹도구 3호)
 
-**배포 주소: <https://yunhaer.github.io/image-tools/>** (GitHub Pages, `main` 브랜치 루트 · 2026-12-16 배포 완료)
+**배포 주소: <https://yunhaer.com/image-tools/>** (GitHub Pages, `main` 브랜치 루트 · 2026-12-16 배포 완료)
 `canonical`·`og:url`·`og:image`·`robots.txt`·`sitemap.xml`이 모두 이 주소 기준으로 맞춰져 있습니다.
 
 "JPG 500KB 이하", "가로 800px", "WebP로 변환" 같은 조건을 맞추는 **순수 정적 웹사이트**입니다.
@@ -82,7 +82,7 @@ python3 -m http.server 8000
    ```
 2. 저장소 **Settings → Pages** → Source: `Deploy from a branch` / `main` / `/ (root)` → Save
    (또는 `gh api -X POST repos/yunhaer/image-tools/pages -f source[branch]=main -f source[path]=/`)
-3. 1~2분 뒤 <https://yunhaer.github.io/image-tools/> 접속 확인.
+3. 1~2분 뒤 <https://yunhaer.com/image-tools/> 접속 확인.
 
 - 저장소 이름을 `image-tools`가 아닌 다른 이름으로 만들면 **주소 5곳**(`index.html`의 `canonical`·`og:url`·`og:image`·`twitter:image`, `privacy.html`의 `canonical`, `robots.txt`의 `Sitemap`, `sitemap.xml`의 `loc`, JSON-LD의 `url`·`@id`)을 함께 바꿔야 합니다.
 - 배포 후 1호(`stock-calc`)·2호(`dilution-sim`) 하단에 3호 링크를 추가하면 내부 링크가 완성됩니다(3호는 이미 두 곳을 링크하고 있습니다).

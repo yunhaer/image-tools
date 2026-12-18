@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!DOCTYPE html><!-- adsense-enrich-2026-12-18 -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -42,7 +42,11 @@
       "inLanguage": "ko",
       "browserRequirements": "Canvas API를 지원하는 최신 브라우저",
       "description": "사진을 서버로 전송하지 않고 브라우저 안에서만 용량 압축, 리사이즈, WebP·JPEG·PNG 포맷 변환을 수행하는 무료 웹 도구. 목표 파일 크기 자동 맞춤, 여러 장 일괄 처리, EXIF 위치·기기 정보 자동 제거를 지원합니다.",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
       "featureList": [
         "드래그 앤 드롭과 여러 장 일괄 처리",
         "용도별 원클릭 프리셋 4종(블로그·쇼핑몰·서류·초경량)",
@@ -62,7 +66,7 @@
           "name": "사진이 서버로 전송되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "전송되지 않습니다. 이 페이지는 이미지를 서버로 업로드하지 않고, 브라우저의 Canvas API로 기기 안에서만 디코딩·리사이즈·재인코딩합니다. 사진이 네트워크로 나가는 요청은 한 건도 없으며, 페이지를 닫으면 메모리에서도 사라집니다. 인터넷을 끊고 새로고침해도 변환이 동작합니다."
+            "text": "전송되지 않습니다. 업로드 요청 자체가 없고, 브라우저의 Canvas API로 기기 안에서만 디코딩·리사이즈·재인코딩합니다. 인터넷을 끊고 새로고침해도 변환이 동작하며, 페이지를 닫으면 메모리에서도 사라집니다."
           }
         },
         {
@@ -70,7 +74,7 @@
           "name": "목표 파일 크기(KB) 자동 맞춤은 어떻게 동작하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "품질 값을 10%에서 100% 사이로 이진 탐색하며, 목표 용량 이하가 되는 가장 높은 품질을 찾습니다. 보통 7~8회 인코딩으로 끝나고, 그중 목표에 가장 가까우면서 넘지 않는 결과를 고릅니다. 최저 품질로도 목표를 넘으면 해상도를 85%씩 줄여 다시 탐색하므로, 300KB 이하 같은 조건을 안정적으로 맞출 수 있습니다."
+            "text": "품질을 10%에서 100% 사이로 이진 탐색하며 목표 이하가 되는 가장 높은 품질을 찾습니다(보통 7~8회). 최저 품질로도 넘으면 해상도를 85%씩 줄여 다시 탐색하므로 300KB 이하 같은 조건을 안정적으로 맞춥니다."
           }
         },
         {
@@ -78,7 +82,7 @@
           "name": "EXIF 위치·촬영 기기 정보가 정말 지워지나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네. Canvas로 다시 그려 새 파일을 만드는 과정에서 원본의 EXIF, GPS, 촬영 일시, 기기 일련번호, XMP 같은 메타데이터 블록이 모두 빠집니다. 이 도구는 원본에서 발견한 GPS·기기 정보를 먼저 알려 주고, 결과 파일을 다시 검사해 메타데이터가 남아 있지 않은지 표시합니다. 원본 파일 자체는 수정되지 않습니다."
+            "text": "네. 다시 그려 새 파일을 만드는 과정에서 EXIF·GPS·촬영 일시·기기 정보·XMP가 모두 빠집니다. 원본에서 발견한 정보를 먼저 알려 주고, 결과 파일을 다시 검사해 메타데이터가 남지 않았는지 표시합니다. 원본 파일은 수정되지 않습니다."
           }
         },
         {
@@ -86,7 +90,7 @@
           "name": "WebP와 JPEG·PNG 중 무엇을 골라야 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "사진은 WebP가 같은 화질에서 JPEG보다 25~35% 가볍습니다. 블로그·웹 게시용이면 WebP, 카페·관공서처럼 파일 형식을 지정하는 곳이면 JPEG를 쓰세요. PNG는 글자·로고처럼 색 경계가 선명하거나 배경 투명이 필요할 때만 쓰고, 사진에는 권하지 않습니다. PNG는 품질 값을 무시하므로 목표 용량은 해상도를 줄여 맞춥니다."
+            "text": "사진은 WebP가 같은 화질에서 JPEG보다 25~35% 가볍습니다. 웹 게시용은 WebP, 형식을 지정하는 접수처는 JPEG, 글자·로고처럼 색 경계가 선명하거나 배경 투명이 필요하면 PNG입니다. PNG는 품질 값이 없어 목표 용량은 해상도로 맞춥니다."
           }
         },
         {
@@ -94,7 +98,7 @@
           "name": "원본보다 용량이 커지거나 흐려질 수 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "이미 작은 사진은 다시 인코딩하면 오히려 커지거나 화질이 떨어질 수 있습니다. 그래서 이 도구는 원본보다 크게 늘리지 않고, 결과 용량이 원본보다 크면 절감률을 음수로 표시해 알려 줍니다. 그럴 때는 원본 유지 모드에서 WebP 품질을 90% 이상으로 올리거나, 그냥 원본을 쓰는 편이 좋습니다."
+            "text": "이미 작은 사진은 다시 인코딩하면 오히려 커지거나 화질이 떨어질 수 있습니다. 그래서 원본보다 크게 늘리지 않고, 결과가 원본보다 크면 절감률을 음수로 표시합니다. 그럴 때는 WebP 품질을 90% 이상으로 올리거나 원본을 그대로 쓰는 편이 낫습니다."
           }
         },
         {
@@ -102,7 +106,7 @@
           "name": "여러 장을 한 번에 저장할 수 있나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "가능합니다. 결과 목록의 ZIP 일괄 저장을 누르면 변환된 사진들이 하나의 ZIP 파일로 묶여 내려받아집니다. ZIP은 브라우저 안에서 직접 만들기 때문에 서버를 거치지 않습니다. 개별 저장, 순차 저장(한 장씩 차례로 내려받기)도 지원합니다."
+            "text": "가능합니다. ZIP 일괄 저장을 누르면 변환된 사진이 하나의 ZIP으로 묶여 내려받아집니다. ZIP도 브라우저 안에서 직접 만들기 때문에 서버를 거치지 않습니다. 개별 저장과 순차 저장(한 장씩)도 지원합니다."
           }
         },
         {
@@ -110,7 +114,7 @@
           "name": "아이폰 HEIC 사진도 변환되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "브라우저가 HEIC를 열 수 있는 경우에만 변환됩니다(최신 iOS 사파리는 가능, 크롬·엣지는 대개 불가). 열리지 않으면 기기에서 먼저 JPG로 바꿔 주세요. 아이폰은 설정 → 카메라 → 포맷 → 높은 호환성을 선택하면 앞으로 JPG로 촬영됩니다."
+            "text": "브라우저가 HEIC를 열 수 있을 때만 됩니다(최신 iOS 사파리는 가능, 크롬·엣지는 대개 불가). 열리지 않으면 기기에서 먼저 JPG로 바꿔 주세요. 아이폰은 설정 → 카메라 → 포맷 → 높은 호환성을 고르면 앞으로 JPG로 찍힙니다."
           }
         }
       ]
@@ -465,11 +469,6 @@
     </div>
   </section>
 
-  <div class="ad-slot" aria-hidden="true">
-    <span>광고 영역</span>
-    <small>Google AdSense 광고가 표시됩니다</small>
-  </div>
-
   <!-- ══════════ 세부 설정 ══════════ -->
   <section class="card" aria-labelledby="set-title">
     <div class="card-head">
@@ -604,11 +603,6 @@
     </div>
   </section>
 
-  <div class="ad-slot ad-slot--inline" aria-hidden="true">
-    <span>광고 영역</span>
-    <small>Google AdSense 광고가 표시됩니다</small>
-  </div>
-
   <!-- ══════════ 사용법 ══════════ -->
   <section class="card guide">
     <h2>이미지 용량 줄이기, 이 도구가 하는 일</h2>
@@ -673,10 +667,6 @@
     </details>
   </section>
 
-  <div class="ad-slot" aria-hidden="true">
-    <span>광고 영역</span>
-    <small>Google AdSense 광고가 표시됩니다</small>
-  </div>
 </main>
 
 <footer class="site-footer">
@@ -690,7 +680,7 @@
         <a href="./privacy.html">개인정보처리방침</a> ·
         <a href="#tool">맨 위로</a> ·
         <a href="https://yunhaer.com/stock-calc/" rel="noopener">주식 평단가·양도세 계산기</a> ·
-        <a href="https://yunhaer.com/dilution-sim/" rel="noopener">CB·유상증자 희석 시뮬레이터</a> · <a href="https://yunhaer.com/health-tax-break-even/" rel="noopener">건보료·종소세 손익분기 계산기</a> · <a href="https://yunhaer.com/kosdaq-risk-calc/" rel="noopener">코스닥 리스크 계산기</a> · <a href="https://yunhaer.com/legal-claims-kit/" rel="noopener">미수금·인지대·내용증명</a> · <a href="https://yunhaer.com/ai-upscaler/" rel="noopener">AI 화질 업스케일러</a> · <a href="https://yunhaer.com/pdf-tools/" rel="noopener">PDF 보안 도구</a> · <a href="https://yunhaer.com/thumb-maker/" rel="noopener">유튜브·블로그 썸네일 제작기</a> · <a href="https://yunhaer.com/qr-studio/" rel="noopener">커스텀 QR 코드 스튜디오</a> · <a href="https://yunhaer.com/" rel="noopener">전체 도구 모음</a>
+        <a href="https://yunhaer.com/dilution-sim/" rel="noopener">CB·유상증자 희석 시뮬레이터</a> · <a href="https://yunhaer.com/health-tax-break-even/" rel="noopener">건보료·종소세 손익분기 계산기</a> · <a href="https://yunhaer.com/kosdaq-risk-calc/" rel="noopener">코스닥 리스크 계산기</a> · <a href="https://yunhaer.com/legal-claims-kit/" rel="noopener">미수금·인지대·내용증명</a> · <a href="https://yunhaer.com/ai-upscaler/" rel="noopener">AI 화질 업스케일러</a> · <a href="https://yunhaer.com/pdf-tools/" rel="noopener">PDF 보안 도구</a> · <a href="https://yunhaer.com/thumb-maker/" rel="noopener">유튜브·블로그 썸네일 제작기</a> · <a href="https://yunhaer.com/qr-studio/" rel="noopener">커스텀 QR 코드 스튜디오</a>  · <a href="https://yunhaer.com/jeonse-safety-calc/" rel="noopener">전세·월세 전환율·깡통전세</a> · <a href="https://yunhaer.com/salary-severance-kit/" rel="noopener">연봉 실수령·퇴직금·실업급여</a> · <a href="https://yunhaer.com/dividend-etf-calc/" rel="noopener">월배당 ETF·배당 건보료</a> · · <a href="https://yunhaer.com/" rel="noopener">전체 도구 모음</a>
       </span>
       <span>사진은 기기 안에서만 처리됩니다</span>
     </div>
